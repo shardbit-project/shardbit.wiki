@@ -34,5 +34,5 @@ The above links reference miscellaneous items for use with the ShardBit network.
 
 ## Social Media Pages
 
-- Twitter: https://twitter.com/ShardBitsEx/ 
+- Twitter: https://twitter.com/ShardBitEx/ 
 - Discord: https://discord.gg/VXDsTpX/ 
